@@ -14,6 +14,7 @@ cp -a base stage
 # The APK log contains an absolute temporary directory and build timestamps.
 : > stage/var/log/apk.log
 cp -r "$SRC/src/root/." stage/
+mkdir -p stage/usr/share/szach
 cp -r "$SRC/licenses" stage/usr/share/szach/
 cp "$SRC/assets/SzachLinux-wallpaper.jpg" stage/usr/share/szach/wallpaper.jpg
 python3 "$SRC/scripts/desktop.py"
