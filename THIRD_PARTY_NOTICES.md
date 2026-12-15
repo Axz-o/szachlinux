@@ -12,3 +12,7 @@ SzachLinux combines original scripts, configuration and artwork with independent
 - The wallpaper is supplied by the user. No public redistribution license for the photographs is assumed. The screenshots also contain this wallpaper.
 
 This project includes the distribution build sources and configuration. It does not bundle all upstream corresponding source archives. Before redistributing binaries, collect the required sources and complete notices for the applicable licenses and check the rights to share the photographs.
+
+## Gambit chess
+
+The board UI in `src/root/usr/share/szach/gambit.py` is GPL-3.0-or-later. Chess rules use [chess 1.11.2](https://pypi.org/project/chess/1.11.2/) by Niklas Fiekas and contributors under GPL-3.0-or-later. See [notice](licenses/chess.txt), [license](licenses/GPL-3) and [original source](vendor/chess-1.11.2.tar.gz). The package is separate from the Alpine package inventory.

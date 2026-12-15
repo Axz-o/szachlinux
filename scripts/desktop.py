@@ -6,7 +6,7 @@ root=Path('stage')
 share=root/'usr/share/szach'
 conf=root/'home/player/.config/openbox'
 conf.mkdir(parents=True,exist_ok=True)
-apps=[('Welcome','welcome','space'),('Terminal','terminal','Return'),('Files','files','e'),('Editor','editor','n'),('Calculator','calc','c'),('System','system','i'),('Settings','settings','s'),('Power','power','Escape')]
+apps=[('Welcome','welcome','space'),('Terminal','terminal','Return'),('Files','files','e'),('Editor','editor','n'),('Calculator','calc','c'),('System','system','i'),('Settings','settings','s'),('Chess','chess','g'),('Power','power','Escape')]
 ns='http://openbox.org/3.4/rc'
 ET.register_namespace('',ns)
 rc=ET.parse(root/'etc/xdg/openbox/rc.xml')
@@ -28,7 +28,7 @@ for name,app,key in apps:
     command='/usr/local/bin/'+('terminal' if app=='terminal' else 'szach '+app)
     b=ET.SubElement(keys,'keybind',key='W-'+key)
     if app=='power':ET.SubElement(main,'separator')
-    it=ET.SubElement(main,'item',label=name,icon=str('/usr/share/szach/'+('rook' if app=='welcome' else app)+'.png'))
+    it=ET.SubElement(main,'item',label=name,icon=str('/usr/share/szach/'+('rook' if app in ('welcome','chess') else app)+'.png'))
     for el in (b,it):ET.SubElement(ET.SubElement(el,'action',name='Execute'),'command').text=command
 rc.write(conf/'rc.xml',encoding='utf-8')
 ET.ElementTree(menu).write(conf/'menu.xml',encoding='utf-8')

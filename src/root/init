@@ -9,5 +9,5 @@ mkdir -p /dev/pts /dev/shm /run/udev /run/player
 mount -t devpts -o gid=5,mode=620,ptmxmode=666 devpts /dev/pts
 mount -t tmpfs -o mode=1777 tmpfs /dev/shm
 hostname szachlinux
-echo '   SzachLinux   /   0.1.0   Gambit      Starting live desktop...'
+echo '   SzachLinux   /   0.2.0   Gambit      Starting live desktop...'
 exec /sbin/init

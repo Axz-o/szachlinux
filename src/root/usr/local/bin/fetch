@@ -5,7 +5,7 @@ def facts():
     cpu=next((x.split(':',1)[1].strip() for x in Path('/proc/cpuinfo').read_text().splitlines() if x.startswith('model name')),platform.machine())
     mem={k:int(v.split()[0]) for k,v in (l.split(':') for l in Path('/proc/meminfo').read_text().splitlines() if l.startswith(('MemTotal:','MemAvailable:')))}
     m=int(float(Path('/proc/uptime').read_text().split()[0]))
-    return [('System','SzachLinux 0.1.0  /  Gambit'),('Kernel',platform.release()+'  '+platform.machine()),('Boot','UEFI' if Path('/sys/firmware/efi').exists() else 'Legacy BIOS'),('CPU',cpu),('Threads',str(os.cpu_count())),('Memory',f"{(mem['MemTotal']-mem['MemAvailable'])//1024} / {mem['MemTotal']//1024} MiB"),('Uptime',f"{m//3600}h {m//60%60}m {m%60}s"),('Shell',os.path.basename(os.environ.get('SHELL','sh')))]
+    return [('System','SzachLinux 0.2.0  /  Gambit'),('Kernel',platform.release()+'  '+platform.machine()),('Boot','UEFI' if Path('/sys/firmware/efi').exists() else 'Legacy BIOS'),('CPU',cpu),('Threads',str(os.cpu_count())),('Memory',f"{(mem['MemTotal']-mem['MemAvailable'])//1024} / {mem['MemTotal']//1024} MiB"),('Uptime',f"{m//3600}h {m//60%60}m {m%60}s"),('Shell',os.path.basename(os.environ.get('SHELL','sh')))]
 if __name__=='__main__':
     logo=[
     '  _   _   _  ',

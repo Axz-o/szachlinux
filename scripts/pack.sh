@@ -17,6 +17,9 @@ cp -a base stage
 : > stage/var/log/apk.log
 cp -r "$SRC/src/root/." stage/
 mkdir -p stage/usr/share/szach
+archive="$SRC/vendor/chess-1.11.2.tar.gz"
+echo "a8b43e5678fdb3000695bdaa573117ad683761e5ca38e591c4826eba6d25bb39  $archive" | sha256sum -c
+tar -xOf "$archive" chess-1.11.2/chess/__init__.py >stage/usr/share/szach/chess.py
 cp -r "$SRC/licenses" stage/usr/share/szach/
 cp "$SRC/assets/SzachLinux-wallpaper.jpg" stage/usr/share/szach/wallpaper.jpg
 python3 "$SRC/scripts/desktop.py"
@@ -26,5 +29,5 @@ chmod 755 stage/init stage/usr/local/bin/*
 find stage -exec touch -h -d "@$SOURCE_DATE_EPOCH" {} +
 find iso -exec touch -h -d "@$SOURCE_DATE_EPOCH" {} +
 (cd stage; find . -print0 | LC_ALL=C sort -z | cpio --null -o -H newc --owner=0:0 --reproducible | zstd -q -T4 -5 -c) >iso/boot/live
-xorriso -as mkisofs --modification-date=2026121500000000 --set_all_file_dates 2026121500000000 -o candidate.iso -V SZACH_010 -r -J -isohybrid-mbr "$U/lib/ISOLINUX/isohdpfx.bin" -c isolinux/boot.cat -b isolinux/isolinux.bin -no-emul-boot -boot-load-size 4 -boot-info-table -eltorito-alt-boot -e boot/efi.img -no-emul-boot -isohybrid-gpt-basdat iso
+xorriso -as mkisofs --modification-date=2026121500000000 --set_all_file_dates 2026121500000000 -o candidate.iso -V SZACH_020 -r -J -isohybrid-mbr "$U/lib/ISOLINUX/isohdpfx.bin" -c isolinux/boot.cat -b isolinux/isolinux.bin -no-emul-boot -boot-load-size 4 -boot-info-table -eltorito-alt-boot -e boot/efi.img -no-emul-boot -isohybrid-gpt-basdat iso
 stat -c '%s bytes' candidate.iso

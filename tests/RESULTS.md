@@ -1,4 +1,17 @@
-# Verification · 15 December 2026
+# SzachLinux 0.2.0 · 15 December 2026
+
+The [release checksum](../dist/SHA256SUMS) is for the 187,695,104-byte ISO tested in QEMU 10.2.1 with 2 GiB RAM and no network adapter. Both machines used a simulated 500 MB USB stick and a separate writable 64 MiB virtual IDE disk. The [before](0.2.0/before.sha256) and [after](0.2.0/after.sha256) disk hashes matched.
+
+The Windows preview also reached Welcome in native QEMU using GTK. The SDL backend stalled during the graphics mode change and is no longer selected by the launcher.
+
+| Boot route | Observed outcome |
+| --- | --- |
+| SeaBIOS USB | [Welcome](0.2.0/welcome.png) launched Chess. Pointer input produced [checkmate](0.2.0/mate.png) with 1. f3 e5 2. g4 Qh4#. Ctrl+S saved a [PGN opened in Editor](0.2.0/pgn.png) with result 0-1. |
+| OVMF USB | [Terminal](0.2.0/terminal.png) reported 0.2.0 and UEFI. Super+G opened [Chess with legal move hints](0.2.0/chess.png). Ctrl+Z took back Nc6, and F [rotated the board](0.2.0/flip.png). |
+
+`py -B tests/game.py -v` passed three regression cases including SAN notation, castling, en passant, underpromotion, checkmate, PGN result and board orientation. These special moves were tested through the rules module. Physical boot, fallback modes and CD boot were not retested for 0.2.0.
+
+## Previous release 0.1.0
 
 **Release tested** — [SzachLinux-0.1.0-amd64.iso](https://github.com/Axz-o/szachlinux/releases/download/v0.1.0/SzachLinux-0.1.0-amd64.iso), SHA-256 `03c531d0e6952bade2935201843dd7dca39523f62b85c059ee972accaadd5a04`.
 

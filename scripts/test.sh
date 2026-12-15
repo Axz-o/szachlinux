@@ -6,7 +6,7 @@ export H="$HOME/.cache/szach/host/usr"
 export LD_LIBRARY_PATH=$H/lib/x86_64-linux-gnu PATH=$H/bin:$H/sbin:$PATH
 mode=${1:-biosusb}
 case "$mode" in biosusb|efiusb|bioscd|eficd) ;; *) echo "Use biosusb, efiusb, bioscd or eficd"; exit 1;; esac
-image=$(realpath "${2:-$SRC/dist/SzachLinux-0.1.0-amd64.iso}")
+image=$(realpath "${2:-$SRC/dist/SzachLinux-0.2.0-amd64.iso}")
 [[ -f "$image" ]] && [[ $(stat -c %s "$image") -lt 450000000 ]] || exit 1
 work=$(mktemp -d "$HOME/.cache/szach/test.XXXXXXXX")
 cd "$work"

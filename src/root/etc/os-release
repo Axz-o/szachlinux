@@ -1,7 +1,7 @@
 NAME="SzachLinux"
 ID=szachlinux
 ID_LIKE=alpine
-VERSION_ID=0.1.0
-VERSION="0.1.0 (Gambit)"
+VERSION_ID=0.2.0
+VERSION="0.2.0 (Gambit)"
 VERSION_CODENAME=gambit
-PRETTY_NAME="SzachLinux 0.1.0 Gambit"
+PRETTY_NAME="SzachLinux 0.2.0 Gambit"

@@ -6,7 +6,7 @@
 <h1 align="center">SZACH LINUX</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.1.0-blue">
+  <img src="https://img.shields.io/badge/Version-0.2.0-blue">
   <img src="https://img.shields.io/badge/Platform-Linux-black">
   <img src="https://img.shields.io/badge/Status-Live_Release-green">
   <img src="https://img.shields.io/badge/Architecture-x86__64-lightgrey">
@@ -14,11 +14,11 @@
 
 ---
 
-## Gambit · 0.1.0
+## Gambit · 0.2.0
 
 **Make your next move.** A self-contained x86_64 live desktop for a 500 MB USB stick. Boot it with 2 GB of RAM or more. Files and preferences live only in RAM and disappear when the session ends.
 
-[Bootable ISO](https://github.com/Axz-o/szachlinux/releases/download/v0.1.0/SzachLinux-0.1.0-amd64.iso) · [SHA-256](dist/SHA256SUMS) · [Instrukcja po polsku](RUFUS-PL.md) · [Test evidence](tests/RESULTS.md)
+[Bootable ISO](https://github.com/Axz-o/szachlinux/releases/download/v0.2.0/SzachLinux-0.2.0-amd64.iso) · [SHA-256](dist/SHA256SUMS) · [Instrukcja po polsku](RUFUS-PL.md) · [Test evidence](tests/RESULTS.md)
 
 ## About
 
@@ -31,14 +31,16 @@ Built for experimentation, creativity and fun.
 ## Screenshots
 
 <p align="center">
-  <img src="./tests/uefi-welcome.png" width="100%">
-  <img src="./tests/terminal.png" width="100%">
+  <img src="./tests/0.2.0/welcome.png" width="100%">
+  <img src="./tests/0.2.0/chess.png" width="100%">
+  <img src="./tests/0.2.0/terminal.png" width="100%">
 </p>
 
 ---
 
 ## Features
 
+- Two-player offline chess, legal move hints, board rotation and PGN export
 - Custom desktop appearance
 - Personalized terminal
 - Custom wallpapers
@@ -48,19 +50,19 @@ Built for experimentation, creativity and fun.
 
 ## Try it in a window
 
-On Windows with Ubuntu 26.04 WSL2, WSLg, Python 3.11+ and the GTK 3 runtime, download the release ISO into the repository's `dist` folder. Double-click `Uruchom-SzachLinux.cmd`. The launcher verifies the ISO and loads it read-only as a virtual USB stick with 2 GiB of RAM. On first launch the script fetches missing QEMU tools into the user cache. No physical disk is attached. Close the window or choose Power off to end the session.
+On Windows, download the release ISO into the repository’s `dist` folder and double-click `Uruchom-SzachLinux.cmd`. It verifies the ISO and boots it read-only from virtual USB with 2 GiB of RAM. It looks for a native QEMU build with GTK in `.cache/qemu-win` or `%ProgramFiles%\qemu` first. The fallback uses Ubuntu 26.04 WSL2, WSLg, Python 3.11+ and GTK 3, fetching missing tools on first use. If WSLg displays a blank window, use native QEMU. No physical disk is attached. Close the window or choose Power off to end the session.
 
 ## Before class
 
-Use a PC where USB boot is permitted. The image supports legacy BIOS and 64-bit UEFI with Secure Boot off. It has no signed Secure Boot chain. School firmware restrictions and real Intel graphics remain untested. Have the [terminal screenshot](tests/terminal.png) and [Python demonstration](tests/python.png) available as a backup.
+Use a PC where USB boot is permitted. The image supports legacy BIOS and 64-bit UEFI with Secure Boot off. It has no signed Secure Boot chain. School firmware restrictions and real Intel graphics remain untested. Have the [terminal screenshot](tests/0.2.0/terminal.png) and [Python demonstration](tests/python.png) available as a backup.
 
 To verify the ISO from PowerShell in this folder, run
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\dist\SzachLinux-0.1.0-amd64.iso
+Get-FileHash -Algorithm SHA256 .\dist\SzachLinux-0.2.0-amd64.iso
 ```
 
-Expected SHA-256 is `03c531d0e6952bade2935201843dd7dca39523f62b85c059ee972accaadd5a04`. The image is 187,695,104 bytes or 179 MiB.
+Expected SHA-256 is `dd26236cb5de418040598896d7368708b7eb1fd76f110ad77c90cd3308710a48`. The image is 187,695,104 bytes or 179 MiB.
 
 ## Write the stick manually
 
@@ -72,12 +74,13 @@ Expected SHA-256 is `03c531d0e6952bade2935201843dd7dca39523f62b85c059ee972accaad
 
 ## Demo
 
-The Windows logo key is **Super**. The first screen is also the launcher. Right-click the desktop for its menu. Click the rook to reopen the launcher. The initial layout is Polish (programmer), the interface is in English and the clock uses Europe/Warsaw.
+The Windows logo key is **Super**. The first screen is also the launcher. Right-click the desktop for its menu. Click the SzachLinux name to reopen the launcher. The separate rook button opens Chess. The initial layout is Polish (programmer), the interface is in English and the clock uses Europe/Warsaw.
 
 | Keys | Action |
 | --- | --- |
 | Super + Enter | Open the Zsh terminal |
 | Super + Space | Open Welcome |
+| Super + G | Play local chess |
 | Super + E | Browse files |
 | Super + N | Start a new text file |
 | Super + C | Calculator |
@@ -86,6 +89,8 @@ The Windows logo key is **Super**. The first screen is also the launcher. Right-
 | Super + D | Show desktop |
 | Alt + Tab / Alt + F4 | Switch / close windows |
 | Super + Esc | Power off or restart |
+
+Play against another person on one board. Select a piece and click a highlighted destination. Use **F** to rotate, **Ctrl+Z** to undo and **Ctrl+S** to save PGN in Documents. Saved games disappear at shutdown. You can also type `chess` in the terminal.
 
 Try `fetch`, `uname -a`, `id`, `ll`, `free -m`, `ip link`, `xinput` and `mount`. Open **Files → Documents → gambit.py** and press **F5** to run Python. The output window stays open until closed. Use Ctrl+O and Ctrl+S in Editor. Press Ctrl+Alt+F2 for a second console and Ctrl+Alt+F1 to return. The console accepts `poweroff` and `reboot`.
 

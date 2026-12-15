@@ -16,7 +16,7 @@ BLUE='#a5dce5'
 RED='#f39180'
 HOME=Path.home()
 SHARE=Path('/usr/share/szach')
-apps={'welcome':'Welcome','terminal':'Terminal','files':'Files','editor':'Editor','calc':'Calculator','system':'System','settings':'Settings','power':'Power'}
+apps={'chess':'Chess','welcome':'Welcome','terminal':'Terminal','files':'Files','editor':'Editor','calc':'Calculator','system':'System','settings':'Settings','power':'Power'}
 mode=sys.argv[1] if len(sys.argv)>1 else 'welcome'
 root=tk.Tk(className='SzachLinux')
 root.withdraw()
@@ -68,7 +68,7 @@ def welcome():
         for i in range(8):
             x=38+14*i
             if (i+j)%2==0:stamp.create_rectangle(x,14*j,x+14,14*j+14,fill=['#222329','#2e2f34','#484639','#7b6d3e'][i//2],outline='')
-    stamp.create_text(143,55,text='0.1.0  GAMBIT',font=('JetBrains Mono',10,'bold'),fill=GOLD,anchor='e')
+    stamp.create_text(143,55,text='0.2.0  GAMBIT',font=('JetBrains Mono',10,'bold'),fill=GOLD,anchor='e')
     line()
     def choose(a):
         launch(a)
@@ -89,9 +89,15 @@ def welcome():
             w.bind('<Enter>',lambda e,w=wrap:paint(w,HOVER))
             w.bind('<Leave>',lambda e,w=wrap:paint(w,SURFACE))
             w.bind('<Button-1>',lambda e,a=app:choose(a))
-    foot=row(pad=(16,0))
+    game=btn(root,'Play chess     /     Two players                         Super + G',lambda:choose('chess'),'rook')
+    game.pack(fill='x',pady=(4,0))
+    foot=row(pad=(14,0))
     text(foot,'Live session   /   Files stay in RAM until power off.',10,DIM).pack(side='left')
     btn(foot,'Power',lambda:choose('power'),'power').pack(side='right')
+def chess():
+    sys.path.insert(0,str(SHARE))
+    from gambit import ChessWindow
+    root.game=ChessWindow(root,icons['rook'])
 def system():
     heading('System information','system')
     facts=runpy.run_path('/usr/local/bin/fetch')['facts']
@@ -287,7 +293,7 @@ def power():
 root.configure(padx=26 if mode=='welcome' else 18,pady=20)
 globals()[mode]()
 if mode not in ('files','editor'):root.resizable(False,False)
-if mode!='editor':root.bind('<Escape>',lambda e:root.destroy())
+if mode not in ('editor','chess'):root.bind('<Escape>',lambda e:root.destroy())
 root.update_idletasks()
 width=min(root.winfo_reqwidth(),root.winfo_screenwidth()-10)
 height=min(root.winfo_reqheight(),root.winfo_screenheight()-90)

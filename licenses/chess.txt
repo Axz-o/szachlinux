@@ -1,0 +1,5 @@
+The chess rules module is from chess 1.11.2 by Niklas Fiekas and contributors.
+https://pypi.org/project/chess/1.11.2/
+Licensed under GNU GPL version 3 or later. See GPL-3 in this directory.
+The original source archive is in vendor/chess-1.11.2.tar.gz in the build tree.
+Only the unmodified chess/__init__.py is installed as chess.py.

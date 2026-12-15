@@ -14,7 +14,7 @@ background_color = #f4d36a 100
 background_color_hover = #ffe48e 100
 background_color_pressed = #e6bf51 100
 
-panel_items = PPPTSECP
+panel_items = PPPPTSECP
 panel_size = 100% 42
 panel_margin = 0 0
 panel_padding = 10 6 6
@@ -81,6 +81,13 @@ button_lclick_command = /usr/local/bin/szach files
 button_padding = 7 4 0
 button_background_id = 2
 button_tooltip = Files   ·   Super + E
+
+button = new
+button_icon = /usr/share/szach/rook.png
+button_lclick_command = /usr/local/bin/szach chess
+button_padding = 7 4 0
+button_background_id = 2
+button_tooltip = Chess   ·   Super + G
 
 button = new
 button_icon = /usr/share/szach/power.png

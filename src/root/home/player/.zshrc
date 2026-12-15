@@ -12,3 +12,4 @@ alias poweroff='echo off >/run/session-action' reboot='echo restart >/run/sessio
 PROMPT='%B%F{yellow}%n%f@%F{cyan}%m%f%b  %F{white}%~%f  %(?.%F{green}.%F{red})❯%f '
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 [[ -n "$DISPLAY" ]] && fetch
+alias chess='szach chess'

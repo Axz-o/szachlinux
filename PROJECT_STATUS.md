@@ -1,32 +1,13 @@
-# SzachLinux 0.1.0 · Gambit
+# SzachLinux 0.2.0 · Gambit
 
-**Release built on 15 December 2026.** The latest tested image is [dist/SzachLinux-0.1.0-amd64.iso](https://github.com/Axz-o/szachlinux/releases/download/v0.1.0/SzachLinux-0.1.0-amd64.iso), 187,695,104 bytes (179 MiB). The [checksum](dist/SHA256SUMS) is `03c531d0e6952bade2935201843dd7dca39523f62b85c059ee972accaadd5a04`.
+15 December 2026. Latest working image is `dist/SzachLinux-0.2.0-amd64.iso`, 187,695,104 bytes. [Release downloads](https://github.com/Axz-o/szachlinux/releases/tag/v0.2.0) · [SHA-256](dist/SHA256SUMS).
 
-## Last successful boot
+The previous 0.1.0 ISO remains available separately. The new image adds a two-player chess board, notation and PGN export to the existing live desktop. Welcome, the desktop menu, panel, shell and Super+G all offer chess access. The Windows preview prefers native GTK QEMU and supports WSLg as a fallback.
 
-15 December 2026, approximately 21:46 Europe/Warsaw. The packaged QEMU BIOS USB smoke test reached Welcome and opened the terminal via Super+Enter. Its simulated internal IDE disk retained its SHA-256. The same release also reached the desktop under UEFI USB, BIOS CD and UEFI CD. [Results and screenshots](tests/RESULTS.md) record the checks and limits.
+Last successful USB tests on 15 December 2026 reached the 0.2.0 desktop under SeaBIOS and OVMF in QEMU. The BIOS run ended a chess game in checkmate and opened its saved PGN in Editor. The UEFI run verified undo and rotation. Attached virtual IDE disks retained their original hashes. [Evidence](tests/RESULTS.md).
 
-## Build and verification
+Run `OFFLINE=1 bash build.sh` in Ubuntu WSL with the populated cache or `bash build.sh` online to populate it. The release ISO is preserved and rebuilds produce separate hash-named candidates. Run `bash scripts/test.sh biosusb` and `bash scripts/test.sh efiusb` to capture smoke test images. Run `py -B tests/game.py` on Windows with Python and Tk to test the chess logic.
 
-Run in Ubuntu WSL2 from the project directory. Cached inputs remain under `~/.cache/szach`.
+Remaining checks include physical USB media, real Intel graphics, school firmware restrictions, network connectivity and fallback graphics. Secure Boot and persistent storage are unsupported. [Rufus guide](RUFUS-PL.md).
 
-```bash
-OFFLINE=1 bash build.sh
-(cd dist && sha256sum -c SHA256SUMS)
-bash scripts/test.sh biosusb
-bash scripts/test.sh efiusb
-```
-
-With a cold cache use `bash build.sh` online. Builds create hash-named candidates separately from the release. [Pass 1](tests/pass1), [pass 2](tests/pass2) and [pass 3](tests/pass3) produced identical SHA-256 values. The third run checked the source packaging adjustment for an initially empty Openbox directory. The interactive QEMU GTK window also reached Welcome on WSLg using a read-only virtual USB stick.
-
-## Completed milestones
-
-1. Located the supplied wallpaper in Downloads, preserved it and verified that the guest JPEG matches the original hash.
-2. Assembled Alpine 3.23 packages and a Linux 6.18.68 module subset in an unprivileged user namespace. Built a compressed, RAM-only root filesystem.
-3. Booted via ISOLINUX and GRUB. Fixed the EFI menu path and regenerated the module index with Alpine depmod to restore USB input.
-4. Implemented the Gambit desktop, launcher, power dialog, terminal, live statistics, Python demo and graphical applications. Fixed panel launchers and decoration padding after visual tests.
-5. Verified dual firmware boot, applications, virtual input and disk hashes. Excluded time-dependent build log data. Packaged notices and instructions.
-
-## Remaining checks and known limits
-
-The physical 500 MB stick, Intel graphics hardware, actual school firmware policy, fallback boot modes and network connectivity remain untested. Secure Boot, persistence, Wi-Fi setup, audio and 3D acceleration are unsupported. No physical device was flashed and Windows boot settings were untouched. Use [the manual Rufus guide](RUFUS-PL.md) on a spare stick and test it on an authorized PC before class. For details see [release notes](RELEASE_NOTES.md).
+The native Windows SDL window stalled at the desktop mode switch. The updated launcher reached Welcome with native Windows GTK QEMU. A clean offline rebuild from the staged repository contents reproduced SHA-256 dd26236cb5de418040598896d7368708b7eb1fd76f110ad77c90cd3308710a48.

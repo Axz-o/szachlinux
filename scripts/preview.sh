@@ -4,10 +4,10 @@ set -euo pipefail
 project=$(cd "$(dirname "$0")/.." && pwd)
 cache="$HOME/.cache/szach"
 H="$cache/host/usr"
-iso=SzachLinux-0.1.0-amd64.iso
+iso=SzachLinux-0.2.0-amd64.iso
 cd "$project/dist"
 if [[ ! -f $iso ]]; then
- echo "Download $iso from https://github.com/Axz-o/szachlinux/releases/tag/v0.1.0 into dist first."
+ echo "Download $iso from https://github.com/Axz-o/szachlinux/releases/tag/v0.2.0 into dist first."
  exit 1
 fi
 sha256sum --check SHA256SUMS
@@ -26,7 +26,7 @@ if ! echo "$expected  live.iso" | sha256sum --check --status; then
  mv "live-$$.iso" live.iso
 fi
 echo "$expected  live.iso" | sha256sum -c
-exec "$H/bin/qemu-system-x86_64" -name "SzachLinux 0.1.0 - Gambit" -L "$H/share/qemu" -L "$H/share/seabios" \
+exec "$H/bin/qemu-system-x86_64" -name "SzachLinux 0.2.0 - Gambit" -L "$H/share/qemu" -L "$H/share/seabios" \
  -machine pc,accel=tcg -cpu max -smp 2 -m 2048 -vga std -display gtk,gl=off,zoom-to-fit=on \
  -nic none -device qemu-xhci -device usb-kbd -device usb-tablet \
  -drive if=none,id=stick,format=raw,readonly=on,file=live.iso -device usb-storage,drive=stick,bootindex=1 \
