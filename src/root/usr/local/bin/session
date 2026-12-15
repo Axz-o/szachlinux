@@ -1,0 +1,13 @@
+#!/bin/sh
+export PATH=/usr/local/bin:$PATH SHELL=/bin/zsh LANG=C.UTF-8
+export PYTHONDONTWRITEBYTECODE=1
+xrdb -nocpp -merge "$HOME/.Xresources"
+xset s off
+xset -dpms
+setxkbmap pl
+feh --no-fehbg --bg-fill /usr/share/szach/wallpaper.jpg
+openbox &
+wm=$!
+tint2 &
+szach welcome &
+wait "$wm"

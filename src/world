@@ -1,0 +1,5 @@
+alpine-baselayout alpine-keys busybox busybox-binsh musl-utils bash nano kmod eudev
+xorg-server xf86-input-libinput xf86-video-fbdev xf86-video-vesa xkeyboard-config xkbcomp xinit xauth xrdb xsetroot xrandr xset xprop xwininfo setxkbmap xterm
+openbox tint2 feh font-inter font-jetbrains-mono font-dejavu fontconfig python3 python3-tkinter
+linux-firmware-i915 curl ca-certificates iproute2-minimal
+zsh zsh-syntax-highlighting eudev-hwids xinput font-cursor-misc capitaine-cursors linux-firmware-xe linux-firmware-rtl_nic

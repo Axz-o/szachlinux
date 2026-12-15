@@ -1,0 +1,16 @@
+#!/bin/sh
+# Use CPU counter deltas, excluding guest time already included in user/nice.
+read -r _ u n s i w irq sirq steal rest </proc/stat
+total=$((u+n+s+i+w+irq+sirq+steal))
+idle=$((i+w))
+state=/run/player/counters
+cpu='  —'
+if [ -r "$state" ]; then
+ read -r prev off <"$state"
+ if [ "$total" -gt "$prev" ]; then
+  cpu=$(printf '%3d%%' "$((100*(total-prev-idle+off)/(total-prev)))")
+ fi
+fi
+echo "$total $idle" >"$state"
+ram=$(awk '/^MemTotal:/ {t=$2} /^MemAvailable:/ {printf "%3d%%",100*(t-$2)/t}' /proc/meminfo)
+printf 'CPU %s    RAM %s\n' "$cpu" "$ram"

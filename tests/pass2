@@ -1,0 +1,24 @@
+Verified 204 Alpine archives and 51 build and test tool archives
+Staging in ~/.cache/szach/build.VCMQQUJ5
+OK: 436.1 MiB in 202 packages
+936500 blocks
+xorriso 1.5.6 : RockRidge filesystem manipulator, libburnia project.
+
+xorriso : NOTE : Environment variable SOURCE_DATE_EPOCH encountered with value 1797292800
+Drive current: -outdev 'stdio:candidate.iso'
+Media current: stdio file, overwriteable
+Media status : is blank
+Media summary: 0 sessions, 0 data blocks, 0 data,  947g free
+Added to ISO image: directory '/'='~/.cache/szach/build.VCMQQUJ5/iso'
+xorriso : UPDATE :      13 files added in 1 seconds
+xorriso : UPDATE :      13 files added in 1 seconds
+xorriso : NOTE : Copying to System Area: 432 bytes from file '~/.cache/szach/host/usr/lib/ISOLINUX/isohdpfx.bin'
+libisofs: NOTE : Aligned image size to cylinder size by 106 blocks
+xorriso : UPDATE :  80.05% done
+ISO image produced: 91648 sectors
+Written to medium : 91648 sectors at LBA 0
+Writing to 'stdio:candidate.iso' completed successfully.
+
+187695104 bytes
+./dist/candidate-03c531d0e6952bad.iso: OK
+Build SHA256 03c531d0e6952bade2935201843dd7dca39523f62b85c059ee972accaadd5a04

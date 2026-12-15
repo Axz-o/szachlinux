@@ -1,0 +1,25 @@
+#!/usr/bin/python3
+import os,platform,socket,pwd,sys
+from pathlib import Path
+def facts():
+    cpu=next((x.split(':',1)[1].strip() for x in Path('/proc/cpuinfo').read_text().splitlines() if x.startswith('model name')),platform.machine())
+    mem={k:int(v.split()[0]) for k,v in (l.split(':') for l in Path('/proc/meminfo').read_text().splitlines() if l.startswith(('MemTotal:','MemAvailable:')))}
+    m=int(float(Path('/proc/uptime').read_text().split()[0]))
+    return [('System','SzachLinux 0.1.0  /  Gambit'),('Kernel',platform.release()+'  '+platform.machine()),('Boot','UEFI' if Path('/sys/firmware/efi').exists() else 'Legacy BIOS'),('CPU',cpu),('Threads',str(os.cpu_count())),('Memory',f"{(mem['MemTotal']-mem['MemAvailable'])//1024} / {mem['MemTotal']//1024} MiB"),('Uptime',f"{m//3600}h {m//60%60}m {m%60}s"),('Shell',os.path.basename(os.environ.get('SHELL','sh')))]
+if __name__=='__main__':
+    logo=[
+    '  _   _   _  ',
+    ' | |_| |_| | ',
+    ' |_________| ',
+    '  \\_______/  ',
+    '   |     |   ',
+    '   |  _  |   ',
+    '  /  | |  \\  ',
+    ' /___|_|___\\ ',
+    '|___________|',
+    '             ']
+    title=pwd.getpwuid(os.getuid()).pw_name+'@'+socket.gethostname()
+    rows=['\x1b[1;33m'+title+'\x1b[0m','─'*len(title)]+[f'\x1b[36m{k:9}\x1b[0m{v[:48]}' for k,v in facts()]
+    print()
+    for a,b in zip(logo,rows):print('  \x1b[33m'+a+'\x1b[0m    '+b)
+    print(' '*19+''.join(f'\x1b[{i}m   ' for i in [100,41,43,42,46,44,45,47])+'\x1b[0m\n')

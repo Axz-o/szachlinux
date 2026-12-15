@@ -1,0 +1,204 @@
+Package	Version	License (upstream metadata)	Origin	URL	aports commit
+alpine-baselayout	3.7.2-r0	GPL-2.0-only	alpine-baselayout	https://gitlab.alpinelinux.org/alpine/aports/-/tree/master/main/alpine-baselayout	15b3b78187b3808104f98f765e9632e0b09281a7
+alpine-baselayout-data	3.7.2-r0	GPL-2.0-only	alpine-baselayout	https://gitlab.alpinelinux.org/alpine/aports/-/tree/master/main/alpine-baselayout	15b3b78187b3808104f98f765e9632e0b09281a7
+alpine-keys	2.6-r0	MIT	alpine-keys	https://alpinelinux.org	b9f23becced4d7b3ccc0fa0f28530243ccd314a0
+aom-libs	3.14.1-r0	BSD-2-Clause AND custom	aom	https://aomedia.org/	ab59db22db1f671fb8e69c79d4a10c273c862292
+at-spi2-core	2.58.3-r0	LGPL-2.1-or-later	at-spi2-core	https://www.freedesktop.org/wiki/Accessibility/AT-SPI2/	4eb091e98ec9eb299f98f8e80a8957d075b01714
+at-spi2-core-libs	2.58.3-r0	LGPL-2.1-or-later	at-spi2-core	https://www.freedesktop.org/wiki/Accessibility/AT-SPI2/	4eb091e98ec9eb299f98f8e80a8957d075b01714
+avahi-libs	0.8-r23	LGPL-2.1-or-later	avahi	https://www.avahi.org/	45af0264ed78dab217fee950d0c954ded2f75b45
+bash	5.3.3-r1	GPL-3.0-or-later	bash	https://www.gnu.org/software/bash/bash.html	62f5c1ced949bdcec9759c442ff0f8e452d22ddb
+brotli-libs	1.2.1-r0	MIT	brotli	https://github.com/google/brotli	613a63bfdea80e8e7ab904805c95e19beedbcde3
+busybox	1.37.0-r31	GPL-2.0-only	busybox	https://busybox.net/	8c52e01869b07e2731a88b5744d52829974d0fe9
+busybox-binsh	1.37.0-r31	GPL-2.0-only	busybox	https://busybox.net/	8c52e01869b07e2731a88b5744d52829974d0fe9
+c-ares	1.34.9-r0	MIT	c-ares	https://c-ares.org/	3ad686d491ca23a0182a59883595ca078960b958
+ca-certificates	20261020-r0	MPL-2.0 AND MIT	ca-certificates	https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/	ac857c298f6fd212498ce76bb87836d940cdba2d
+ca-certificates-bundle	20261020-r0	MPL-2.0 AND MIT	ca-certificates	https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/	ac857c298f6fd212498ce76bb87836d940cdba2d
+cairo	1.18.4-r0	LGPL-2.1-or-later OR MPL-1.1	cairo	https://cairographics.org/	40c3c861222abecc3a9875382deb3401a3df73df
+cairo-gobject	1.18.4-r0	LGPL-2.1-or-later OR MPL-1.1	cairo	https://cairographics.org/	40c3c861222abecc3a9875382deb3401a3df73df
+capitaine-cursors	4-r1	LGPL-3.0-or-later	capitaine-cursors	https://github.com/keeferrourke/capitaine-cursors	4a47db5de7eb7d1880d4ff1b635a9a14fa2fb8e0
+cups-libs	2.4.18-r0	Apache-2.0	cups	https://github.com/OpenPrinting/cups/	657e9f721531055df6710f92c4b2767da052beca
+curl	8.23.0-r0	curl	curl	https://curl.se/	856d76205ed1b7f875d32fd7b72eb93912f32acd
+curl-zsh-completion	8.23.0-r0	curl	curl	https://curl.se/	856d76205ed1b7f875d32fd7b72eb93912f32acd
+dbus-libs	1.16.6-r0	AFL-2.1 OR GPL-2.0-or-later	dbus	https://www.freedesktop.org/Software/dbus	9ece4370c0e34aa320ce96567c7891c7909bd75a
+encodings	1.1.0-r0	Public Domain	encodings	https://xorg.freedesktop.org/	c690d2215724c06db60faa7a7de4b8f0d2720682
+eudev	3.2.14-r6	GPL-2.0-or-later	eudev	https://github.com/eudev-project/eudev	4133df77f8cc98f92679b79de07736589fa48bff
+eudev-hwids	3.2.14-r6	GPL-2.0-or-later	eudev	https://github.com/eudev-project/eudev	4133df77f8cc98f92679b79de07736589fa48bff
+eudev-libs	3.2.14-r6	GPL-2.0-or-later	eudev	https://github.com/eudev-project/eudev	4133df77f8cc98f92679b79de07736589fa48bff
+feh	3.11.2-r0	MIT-feh	feh	https://feh.finalrewind.org	6a29485a5d768d09044298836df9a44c40d36e7a
+font-alias	1.0.5-r0	custom	font-alias	https://xorg.freedesktop.org/	ae9232982eb677d120e663a4ead0cabc81b244d8
+font-cursor-misc	1.0.4-r1	Public Domain	font-cursor-misc	https://xorg.freedesktop.org/	b24a4cdf2a2e4b41de4d78979aa9aae0d1383ebc
+font-dejavu	2.37-r6	Bitstream-Vera	font-dejavu	https://dejavu-fonts.github.io/	59420f440b2e664f7be1a6e135a3175aab56cd51
+font-inter	4.1-r2	OFL-1.1	font-inter	https://rsms.me/inter/	fe45bfe8c5133e94712fe6feda4391e64cd610ec
+font-jetbrains-mono	2.304-r2	OFL-1.1	font-jetbrains-mono	https://jetbrains.com/mono	83f00ed51ec0eff5ab2abc566f9fb41bf425b14f
+font-misc-misc	1.1.3-r1	Public Domain	font-misc-misc	https://xorg.freedesktop.org/	b24a4cdf2a2e4b41de4d78979aa9aae0d1383ebc
+fontconfig	2.17.1-r0	MIT	fontconfig	https://www.freedesktop.org/wiki/Software/fontconfig	a4cef7ffeb3d7da066e5e50737a9320d1af7d583
+freetype	2.14.3-r0	FTL OR GPL-2.0-or-later	freetype	https://www.freetype.org/	aee2527f036d5c2764df16f8d12a3a9f3b47c940
+fribidi	1.0.16-r2	LGPL-2.1-or-later	fribidi	https://github.com/fribidi/fribidi	37aa9db82422a2162c3b8ab300c932df27b63f02
+gdbm	1.26-r0	GPL-3.0-or-later	gdbm	https://www.gnu.org/software/gdbm/	1ea03990396db618edfcc8a9a0bc6b72662bac8f
+gdk-pixbuf	2.44.4-r0	LGPL-2.1-or-later	gdk-pixbuf	https://gitlab.gnome.org/GNOME/gdk-pixbuf	c704d7d842c18bc05dfe5e308fb562ba59e9f065
+giflib	5.2.2-r2	MIT	giflib	https://sourceforge.net/projects/giflib/	8081f5aafd42d9e5871040061c3d6e5a0a01be32
+glib	2.86.5-r0	LGPL-2.1-or-later	glib	https://developer.gnome.org/glib/	2f9cdbdf0f35a9a7087b8eba731b88b17efb4fde
+gmp	6.3.0-r4	LGPL-3.0-or-later OR GPL-2.0-or-later	gmp	https://gmplib.org/	8bfc27fafbf6c27761b150c571c3075a5a3db0de
+gnutls	3.8.14-r0	LGPL-2.1-or-later	gnutls	https://www.gnutls.org/	b4b021ee221fb3ef92450f39b3e8b705bd3861be
+gobject-introspection	1.86.0-r0	LGPL-2.0-or-later AND GPL-2.0-or-later AND MIT	gobject-introspection	https://gi.readthedocs.io	d8cfc2db8a8678e842931588d15c0f65016c90b2
+graphite2	1.3.14-r6	LGPL-2.1-or-later OR MPL-1.1	graphite2	https://graphite.sil.org/	0016c47e531622da02431c8958156d300ba3ec12
+gtk+3.0	3.24.51-r0	LGPL-2.1-or-later	gtk+3.0	https://www.gtk.org/	76fd86ee64a8da8d85aa26a48842da81f41e371c
+gtk-update-icon-cache	3.24.51-r0	LGPL-2.1-or-later	gtk+3.0	https://www.gtk.org/	76fd86ee64a8da8d85aa26a48842da81f41e371c
+harfbuzz	12.2.0-r0	MIT	harfbuzz	https://harfbuzz.github.io/	7b09e7856925dba1465f70e1548981b38e426309
+hicolor-icon-theme	0.18-r0	GPL-2.0-or-later	hicolor-icon-theme	https://www.freedesktop.org/wiki/Software/icon-theme/	0d5b763d2fa803e7d71b4d2272a138842e4966fa
+hwdata-pci	0.401-r0	GPL-2.0-or-later OR XFree86-1.1	hwdata	https://github.com/vcrhonek/hwdata	fb9b8f31ea1b00d9ec53cddb3efeef71100a57dc
+imlib2	1.12.4-r1	Imlib2	imlib2	https://sourceforge.net/projects/enlightenment/	140c13794cfc436c2e42de75695185b01e22daec
+iproute2-minimal	6.17.0-r0	GPL-2.0-or-later	iproute2	https://wiki.linuxfoundation.org/networking/iproute2	e2795cf60b102263faabe89313c70776a13101e7
+kmod	34.2-r1	GPL-2.0-or-later	kmod	http://git.kernel.org/?p=utils/kernel/kmod/kmod.git;a=summary	1997195d08a4d0e04899714802276d89d1ad4cb2
+kmod-libs	34.2-r1	LGPL-2.1-or-later	kmod	http://git.kernel.org/?p=utils/kernel/kmod/kmod.git;a=summary	1997195d08a4d0e04899714802276d89d1ad4cb2
+kmod-zsh-completion	34.2-r1	GPL-2.0-or-later	kmod	http://git.kernel.org/?p=utils/kernel/kmod/kmod.git;a=summary	1997195d08a4d0e04899714802276d89d1ad4cb2
+libatk-1.0	2.58.3-r0	LGPL-2.1-or-later	at-spi2-core	https://www.freedesktop.org/wiki/Accessibility/AT-SPI2/	4eb091e98ec9eb299f98f8e80a8957d075b01714
+libatk-bridge-2.0	2.58.3-r0	LGPL-2.1-or-later	at-spi2-core	https://www.freedesktop.org/wiki/Accessibility/AT-SPI2/	4eb091e98ec9eb299f98f8e80a8957d075b01714
+libblkid	2.41.6-r1	LGPL-2.1-or-later	util-linux	https://git.kernel.org/cgit/utils/util-linux/util-linux.git	96f05433b217acf92bee031df551b10d8b3a1ec2
+libbsd	0.12.2-r0	BSD-3-Clause	libbsd	https://libbsd.freedesktop.org/	02365e78d654a7beb23fd35d7d69f4a649009ede
+libbz2	1.0.8-r6	bzip2-1.0.6	bzip2	https://sourceware.org/bzip2/	33283848034c9885d984c8e8697c645c57324938
+libcap2	2.78-r0	BSD-3-Clause OR GPL-2.0-only	libcap	https://sites.google.com/site/fullycapable/	91f6971a1590396adc8c65ddf45c324f9540a1a0
+libcrypto3	3.5.10-r0	Apache-2.0	openssl	https://www.openssl.org/	ca300c84a591f8d66fcc58f99b6d72beb42b04c7
+libcurl	8.23.0-r0	curl	curl	https://curl.se/	856d76205ed1b7f875d32fd7b72eb93912f32acd
+libdav1d	1.5.2-r0	BSD-2-Clause	dav1d	https://code.videolan.org/videolan/dav1d	0567d6a87dfd9cd8b674749b073cae7cbeef550e
+libde265	1.0.16-r0	LGPL-3.0-or-later	libde265	https://github.com/strukturag/libde265	221bec134d57a90a9e490526e2efb157af341ff7
+libdrm	2.4.131-r0	MIT	libdrm	https://gitlab.freedesktop.org/mesa/drm	d92e0c6152e19538eb19b3758fddcde4d5bfd2b7
+libeconf	0.8.3-r0	MIT	libeconf	https://github.com/openSUSE/libeconf	36b72fb9c0502028e6dd976e5ec5ee852fac39be
+libelf	0.194-r0	GPL-3.0-or-later AND ( GPL-2.0-or-later OR LGPL-3.0-or-later )	elfutils	https://sourceware.org/elfutils/	259dc49ec841e9c3c74fdae2f047e07ceb7035e8
+libepoxy	1.5.10-r1	MIT	libepoxy	https://github.com/anholt/libepoxy	6bd45b53fb316dc01bda59f5feaf1e127eb64f22
+libevdev	1.13.6-r0	MIT	libevdev	https://www.freedesktop.org/wiki/Software/libevdev	2af4dd0082956420a61fe680bb3da04034e67e34
+libexpat	2.11.0-r0	MIT	expat	https://libexpat.github.io/	e6cf53fbaa7a1a570c9e87289c437a98d76b0f98
+libffi	3.8.3-r0	MIT	libffi	https://sourceware.org/libffi/	e2b2fbfbf7ce6fdcc21a18ae979e0a2317e8882d
+libfontenc	1.1.10-r0	MIT	libfontenc	https://xorg.freedesktop.org/	a808fdc737ce5799d04e576f8d5c5d82ea63400c
+libgcc	15.2.0-r2	GPL-2.0-or-later AND LGPL-2.1-or-later	gcc	https://gcc.gnu.org	7fa6e7fd3465c5ff89cc33a56d20bf4d59105aaf
+libheif	1.23.0-r0	LGPL-3.0-or-later	libheif	https://www.libde265.org/	522921c532dfce95d781860603291f6535cf6d91
+libice	1.1.2-r0	X11	libice	https://xorg.freedesktop.org/	d4941e833167c30aa1172e6d8420d084698254ab
+libid3tag	0.16.3-r0	GPL-2.0-or-later	libid3tag	https://codeberg.org/tenacityteam/libid3tag	6a56a74cb41e59aea34800094f3e6205ccb4655f
+libidn2	2.3.8-r0	GPL-2.0-or-later OR LGPL-3.0-or-later	libidn2	https://www.gnu.org/software/libidn#libidn2	8240e09aa2fdd8f9979b2016be082273965aff0c
+libinput-libs	1.30.3-r0	MIT	libinput	https://www.freedesktop.org/wiki/Software/libinput	bbf576395af549078eeabf44f8e152f92f0e5f50
+libinput-udev	1.30.3-r0	MIT	libinput	https://www.freedesktop.org/wiki/Software/libinput	bbf576395af549078eeabf44f8e152f92f0e5f50
+libintl	0.24.1-r1	LGPL-2.1-or-later	gettext	https://www.gnu.org/software/gettext/gettext.html	c82bd9e35f215c0e39ee43d1aa8c55c230bfbeec
+libjpeg-turbo	3.1.2-r0	BSD-3-Clause AND IJG AND Zlib	libjpeg-turbo	https://libjpeg-turbo.org/	2398baae02b58ff3a036914305607a6c573fba68
+libmagic	5.46-r2	BSD-2-Clause	file	https://www.darwinsys.com/file/	bd570c2a8fc5988357b1415c93c0c69b3f4c8996
+libmd	1.1.0-r0	BSD-3-Clause AND BSD-2-Clause AND ISC AND Beerware AND Public Domain	libmd	https://www.hadrons.org/software/libmd/	73e716067b9edc32c4cc7818cb7d206e57fdde15
+libmnl	1.0.5-r2	LGPL-2.1-or-later	libmnl	https://www.netfilter.org/projects/libmnl/	fc95c59998285564fbcb0bfb2443898c62e10171
+libmount	2.41.6-r1	LGPL-2.1-or-later	util-linux	https://git.kernel.org/cgit/utils/util-linux/util-linux.git	96f05433b217acf92bee031df551b10d8b3a1ec2
+libncursesw	6.5_p20251123-r0	X11	ncurses	https://invisible-island.net/ncurses/	f7479f62dcb52ace52d99650c80de275010ec3ac
+libpanelw	6.5_p20251123-r0	X11	ncurses	https://invisible-island.net/ncurses/	f7479f62dcb52ace52d99650c80de275010ec3ac
+libpciaccess	0.18.1-r1	X11	libpciaccess	https://xorg.freedesktop.org/	8780c9e0d8529584ddb2c94b97afac3559b14b7b
+libpng	1.6.59-r0	Libpng	libpng	http://www.libpng.org	4f01c4a6e0c85abf2ad075b9cbf1e6df4a4921a4
+libpsl	0.21.5-r3	MIT	libpsl	https://rockdaboot.github.io/libpsl	6bd45b53fb316dc01bda59f5feaf1e127eb64f22
+librsvg	2.61.2-r0	LGPL-2.1-or-later	librsvg	https://gitlab.gnome.org/GNOME/librsvg	b3a1ef23320093a13d53e898b8894ef793de28d6
+libsharpyuv	1.6.0-r0	BSD-3-Clause	libwebp	https://developers.google.com/speed/webp	af8b48fabd19b69b00f5efe192f461896a38cf74
+libsm	1.2.6-r0	MIT	libsm	https://xorg.freedesktop.org/	4eaa957537767ad0344894ad0e609068b26bf85d
+libssl3	3.5.10-r0	Apache-2.0	openssl	https://www.openssl.org/	ca300c84a591f8d66fcc58f99b6d72beb42b04c7
+libstdc++	15.2.0-r2	GPL-2.0-or-later AND LGPL-2.1-or-later	gcc	https://gcc.gnu.org	7fa6e7fd3465c5ff89cc33a56d20bf4d59105aaf
+libtasn1	4.21.0-r0	LGPL-2.1-or-later	libtasn1	https://www.gnu.org/software/gnutls/	d24da2882e7c664f0896af597d09a6ec0c6d1658
+libunistring	1.4.1-r0	GPL-2.0-or-later OR LGPL-3.0-or-later	libunistring	https://www.gnu.org/software/libunistring/	cd5407e1341869af38d836fe83f9dbc98799f43a
+libuuid	2.41.6-r1	BSD-3-Clause	util-linux	https://git.kernel.org/cgit/utils/util-linux/util-linux.git	96f05433b217acf92bee031df551b10d8b3a1ec2
+libwebp	1.6.0-r0	BSD-3-Clause	libwebp	https://developers.google.com/speed/webp	af8b48fabd19b69b00f5efe192f461896a38cf74
+libwebpdemux	1.6.0-r0	BSD-3-Clause	libwebp	https://developers.google.com/speed/webp	af8b48fabd19b69b00f5efe192f461896a38cf74
+libx11	1.8.12-r1	X11	libx11	https://xorg.freedesktop.org/	052db120ba31c42adbabf71c79f7192b769afc87
+libxau	1.0.12-r0	MIT	libxau	https://xorg.freedesktop.org/	6bd45b53fb316dc01bda59f5feaf1e127eb64f22
+libxaw	1.0.16-r1	MIT	libxaw	https://www.x.org/	614e9166706cec427fc3d907b8d981390a42e088
+libxcb	1.17.0-r1	MIT	libxcb	https://xcb.freedesktop.org/	31f4b3d77ed540ea6a73d15be18002af5552010c
+libxcomposite	0.4.6-r5	MIT	libxcomposite	https://xorg.freedesktop.org/	614e9166706cec427fc3d907b8d981390a42e088
+libxcursor	1.2.3-r0	MIT	libxcursor	https://xorg.freedesktop.org/	1d6d12ed6f5cc1fc2e382d0bdc6fc90712745e8a
+libxcvt	0.1.3-r0	custom	libxcvt	https://gitlab.freedesktop.org/xorg/lib/libxcvt	6bd45b53fb316dc01bda59f5feaf1e127eb64f22
+libxdamage	1.1.6-r5	MIT	libxdamage	https://xorg.freedesktop.org/	614e9166706cec427fc3d907b8d981390a42e088
+libxdmcp	1.1.5-r1	MIT	libxdmcp	https://xorg.freedesktop.org/	614e9166706cec427fc3d907b8d981390a42e088
+libxext	1.3.6-r2	MIT	libxext	https://xorg.freedesktop.org/	614e9166706cec427fc3d907b8d981390a42e088
+libxfixes	6.0.2-r0	MIT	libxfixes	https://xorg.freedesktop.org/	9d33b3af389f39ad78c80e3274aaf5adbbdb8150
+libxfont2	2.0.7-r0	MIT	libxfont2	https://www.x.org	82328476b26cd74c105f4759a9cd9c271b5bb75f
+libxft	2.3.9-r0	MIT	libxft	https://xorg.freedesktop.org/	9a4062b0f278b43370faa58195206c5ef94e7899
+libxi	1.8.2-r0	MIT AND X11	libxi	https://www.x.org	c8f6e25cf06e780fa669e89d6b1468edeac5714b
+libxinerama	1.1.5-r4	MIT	libxinerama	https://xorg.freedesktop.org/	614e9166706cec427fc3d907b8d981390a42e088
+libxkbcommon	1.12.2-r0	MIT AND MIT-open-group AND HPND AND HPND-sell-variant AND LicenseRef-digital-equipment-corporation	libxkbcommon	https://xkbcommon.org/	feaed89653e3a803870e19d6ec47f41a84bed515
+libxkbfile	1.1.3-r0	MIT	libxkbfile	https://xorg.freedesktop.org/	b1d387b24ddf55940c59aff7cc326d1df88f7ed6
+libxml2	2.13.9-r2	MIT	libxml2	https://gitlab.gnome.org/GNOME/libxml2	0a3b06bd3e73ef654de3690368854646d50dc466
+libxmu	1.2.1-r0	MIT	libxmu	https://xorg.freedesktop.org/	02a824efdb1a6591d6be6f91c41a3431e7748b38
+libxpm	3.5.19-r0	X11	libxpm	https://xorg.freedesktop.org/	d6f442e3c00ca4c16b383d7fad5fa5cb78704a78
+libxrandr	1.5.4-r1	MIT	libxrandr	https://xorg.freedesktop.org/	614e9166706cec427fc3d907b8d981390a42e088
+libxrender	0.9.12-r0	MIT	libxrender	https://xorg.freedesktop.org/	74030d4140b68e8d4d36a357751f156ab31840c2
+libxshmfence	1.3.3-r0	MIT	libxshmfence	https://www.x.org/	8bac74716d06c84627ab02d101fd9d2bafd0a34c
+libxt	1.3.1-r0	MIT	libxt	https://xorg.freedesktop.org/	60222ebeadec75e483e49194130c6963d0fcbf75
+libxtst	1.2.5-r0	MIT	libxtst	https://wiki.freedesktop.org/xorg/	f285d63f704f8e1c74e14ca7abceb419383922c9
+libxxf86vm	1.1.7-r0	MIT	libxxf86vm	https://xorg.freedesktop.org/	df524ecbbafceb33e493d33f0d8105aa059374d0
+linux-firmware-i915	20251125-r1	custom	linux-firmware	https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary	4ad3e878cae63b54044a30f64a9bebe2fa68cc45
+linux-firmware-rtl_nic	20251125-r1	custom	linux-firmware	https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary	4ad3e878cae63b54044a30f64a9bebe2fa68cc45
+linux-firmware-xe	20251125-r1	custom	linux-firmware	https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary	4ad3e878cae63b54044a30f64a9bebe2fa68cc45
+llvm21-libs	21.1.2-r1	Apache-2.0	llvm21	https://llvm.org/	f666be231749626f0feecadb7a04dd3ea2ef2e66
+mcookie	2.41.6-r1	Public-Domain	util-linux	https://git.kernel.org/cgit/utils/util-linux/util-linux.git	96f05433b217acf92bee031df551b10d8b3a1ec2
+mesa	25.2.7-r1	MIT AND SGI-B-2.0 AND BSL-1.0	mesa	https://www.mesa3d.org	23b68adf73ba245a6db00f1fa4779a29ad00c6f1
+mesa-egl	25.2.7-r1	MIT AND SGI-B-2.0 AND BSL-1.0	mesa	https://www.mesa3d.org	23b68adf73ba245a6db00f1fa4779a29ad00c6f1
+mesa-gbm	25.2.7-r1	MIT AND SGI-B-2.0 AND BSL-1.0	mesa	https://www.mesa3d.org	23b68adf73ba245a6db00f1fa4779a29ad00c6f1
+mesa-gl	25.2.7-r1	MIT AND SGI-B-2.0 AND BSL-1.0	mesa	https://www.mesa3d.org	23b68adf73ba245a6db00f1fa4779a29ad00c6f1
+mesa-gles	25.2.7-r1	MIT AND SGI-B-2.0 AND BSL-1.0	mesa	https://www.mesa3d.org	23b68adf73ba245a6db00f1fa4779a29ad00c6f1
+mkfontscale	1.2.3-r1	MIT	mkfontscale	https://xorg.freedesktop.org/	d3b558e1b8572decb53ac74fe4f3a5393fdb2eb9
+mpdecimal	4.0.1-r0	BSD-2-Clause	mpdecimal	https://www.bytereef.org/mpdecimal/index.html	c0519b85456e9b838e3142e1d233aab0b433b476
+mtdev	1.1.7-r0	MIT	mtdev	http://bitmath.org/code/mtdev/	6867e384dbfbd0b8efadbca989e9778190e89496
+musl	1.2.5-r24	MIT	musl	https://musl.libc.org/	fd05fc094264bce4fb76efc6c7f61ba4abfcb609
+musl-utils	1.2.5-r24	MIT AND BSD-2-Clause AND GPL-2.0-or-later	musl	https://musl.libc.org/	fd05fc094264bce4fb76efc6c7f61ba4abfcb609
+nano	8.7-r0	GPL-3.0-or-later	nano	https://www.nano-editor.org/	f87ace1b89b06d6f366ab9dc73b87ae4317a26e9
+ncurses-terminfo-base	6.5_p20251123-r0	X11	ncurses	https://invisible-island.net/ncurses/	f7479f62dcb52ace52d99650c80de275010ec3ac
+nettle	3.10.2-r0	GPL-2.0-or-later OR LGPL-3.0-or-later	nettle	https://www.lysator.liu.se/~nisse/nettle/	bf898e6d067c1c0ecc0f5ff39c79fc893399acd8
+nghttp2-libs	1.69.0-r0	MIT	nghttp2	https://nghttp2.org	40d265063c14143f5ef8a35c216b9e6392d120a7
+numactl	2.0.18-r0	LGPL-2.1-only	numactl	https://github.com/numactl/numactl	1800f4f0060aa17fbe10686a0a66161b216c5bf9
+openbox	3.6.1-r8	GPL-2.0-or-later	openbox	http://openbox.org	6867e384dbfbd0b8efadbca989e9778190e89496
+openbox-libs	3.6.1-r8	GPL-2.0-or-later	openbox	http://openbox.org	6867e384dbfbd0b8efadbca989e9778190e89496
+p11-kit	0.26.2-r0	BSD-3-Clause	p11-kit	https://p11-glue.freedesktop.org/	aed5e711c81fd743df6b736f30c43625410b613b
+p11-kit-zsh-completion	0.26.2-r0	BSD-3-Clause	p11-kit	https://p11-glue.freedesktop.org/	aed5e711c81fd743df6b736f30c43625410b613b
+pango	1.56.4-r0	LGPL-2.1-or-later	pango	https://www.pango.org/	2cd9c42d32129f416a7d8fb10b13b0257b7c67ac
+pcre2	10.49-r0	BSD-3-Clause	pcre2	https://pcre.org/	d3daff575f2cf4da02cba798b41436b60d843444
+pixman	0.46.4-r0	MIT	pixman	https://gitlab.freedesktop.org/pixman	9337ac809a431f004386ea3e279e3d55f770e7d3
+pkgconf	2.5.1-r0	ISC	pkgconf	https://gitea.treehouse.systems/ariadne/pkgconf	c6f80aa8e59c70d19e2d556c526f151656058536
+pyc	3.12.16-r0	PSF-2.0	python3	https://www.python.org/	2ed0b6528f61b45078aecaed0140299ec38c97ef
+python3	3.12.16-r0	PSF-2.0	python3	https://www.python.org/	2ed0b6528f61b45078aecaed0140299ec38c97ef
+python3-pyc	3.12.16-r0	PSF-2.0	python3	https://www.python.org/	2ed0b6528f61b45078aecaed0140299ec38c97ef
+python3-pycache-pyc0	3.12.16-r0	PSF-2.0	python3	https://www.python.org/	2ed0b6528f61b45078aecaed0140299ec38c97ef
+python3-tkinter	3.12.16-r0	PSF-2.0	python3-tkinter	https://wiki.python.org/moin/TkInter	6e7e52d7b40e01a2d10bdb7537353d606647ed92
+python3-tkinter-pyc	3.12.16-r0	PSF-2.0	python3-tkinter	https://wiki.python.org/moin/TkInter	6e7e52d7b40e01a2d10bdb7537353d606647ed92
+readline	8.3.1-r0	GPL-3.0-or-later	readline	https://tiswww.cwru.edu/php/chet/readline/rltop.html	1d76ecdcac4abea004f7946038405cdb8b214522
+scanelf	1.3.8-r2	GPL-2.0-only	pax-utils	https://wiki.gentoo.org/wiki/Hardened/PaX_Utilities	3912b4fa83437852312ad3c37a00229ff59fab1c
+setxkbmap	1.3.4-r0	MIT	setxkbmap	https://xorg.freedesktop.org/	6debb97693d3b9a56a8d46eb55c129e4eb822c5e
+shared-mime-info	2.4-r6	GPL-2.0-or-later	shared-mime-info	https://www.freedesktop.org/Software/shared-mime-info	928e1a4d6ab69057a9b8db5dd8b3077e06a0c0ec
+spirv-tools	1.4.321.0-r1	Apache-2.0	spirv-tools	https://github.com/KhronosGroup/SPIRV-Tools	94ac3ba7cbdcf6eac6dfe663d0724a32fa528374
+sqlite-libs	3.53.4-r0	blessing	sqlite	https://www.sqlite.org/	b45fc81206707171f23602615ce5619166014323
+ssl_client	1.37.0-r31	GPL-2.0-only	busybox	https://busybox.net/	8c52e01869b07e2731a88b5744d52829974d0fe9
+startup-notification	0.12-r8	LGPL-2.0-or-later	startup-notification	https://www.freedesktop.org/wiki/Software/startup-notification	2f99c9e0b8bca06e7dd4994d08e96cc8df138b0d
+tcl	8.6.17-r0	TCL	tcl	https://www.tcl-lang.org/	6eac60997deaa6832b29f7976c99c14e435ca19a
+tiff	4.7.2-r0	libtiff	tiff	https://gitlab.com/libtiff/libtiff	cb8252e3e3ee164afa9d059131ad7c3a91a34485
+tint2	17.1.3-r1	GPL-2.0-only	tint2	https://gitlab.com/nick87720z/tint2/	be91f091976245dadc30c72c5fe5c8cda3a1c9e3
+tk	8.6.17-r0	TCL	tk	https://www.tcl-lang.org/	ac3248598e05c0930cac0d6c9d73bbdd514bbb2c
+tzdata	2026f-r0	Public-Domain	tzdata	https://www.iana.org/time-zones	77039815ef32831fa87770f5da2b6e85db8c23d4
+udev-init-scripts	35-r1	GPL-2.0-only	udev-init-scripts	https://gitweb.gentoo.org/repo/gentoo.git/tree/sys-fs/udev-init-scripts	7501172a312403cb494042f8aa8f9faf7b354790
+util-macros	1.20.2-r0	MIT	util-macros	https://xorg.freedesktop.org	ff5bcaba738490af891f11024ced8940d8f9eeb4
+wayland-libs-client	1.24.0-r0	MIT	wayland	https://wayland.freedesktop.org	2c042d546b8af1e94b7f86fe80e2c0fa14933ee9
+wayland-libs-cursor	1.24.0-r0	MIT	wayland	https://wayland.freedesktop.org	2c042d546b8af1e94b7f86fe80e2c0fa14933ee9
+wayland-libs-egl	1.24.0-r0	MIT	wayland	https://wayland.freedesktop.org	2c042d546b8af1e94b7f86fe80e2c0fa14933ee9
+x265-libs	4.1-r0	GPL-2.0-or-later	x265	https://www.videolan.org/developers/x265.html	d3b7a03815c4db9a1561bcad406ade4209c08145
+xauth	1.1.4-r0	custom	xauth	https://xorg.freedesktop.org/	47f028ffb10fb6d158468f208c2fa12f85d59a85
+xcb-util	0.4.1-r3	MIT	xcb-util	https://xcb.freedesktop.org/	33283848034c9885d984c8e8697c645c57324938
+xf86-input-libinput	1.5.0-r0	MIT	xf86-input-libinput	https://xorg.freedesktop.org	7787f52ced2a897fd64df3f78dd0fac3d9426f5c
+xf86-video-fbdev	0.5.0-r6	MIT	xf86-video-fbdev	https://www.x.org	614e9166706cec427fc3d907b8d981390a42e088
+xf86-video-vesa	2.6.0-r4	MIT	xf86-video-vesa	https://xorg.freedesktop.org/wiki/	e687249793e013a4804c0830018a56e1dbb590ee
+xinit	1.4.4-r0	MIT	xinit	https://xorg.freedesktop.org/	047b564ce73b62cc996735eae70c03591b3d792a
+xinput	1.6.4-r2	MIT	xinput	https://xorg.freedesktop.org/	fc2adda941f53746f3a5e77e49a18c413b6f61bc
+xkbcomp	1.5.0-r0	MIT	xkbcomp	https://xorg.freedesktop.org	062a476c0c2e5a84a7abca381d6465c0c2d530df
+xkeyboard-config	2.46-r0	MIT	xkeyboard-config	https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config	e41306ff207a0d0a580c88ab8a9e7d6258281392
+xmodmap	1.0.11-r1	MIT	xmodmap	https://xorg.freedesktop.org/	1c8874eacceeaf02712129a30a1bbdab7be04528
+xorg-server	21.1.23-r0	MIT	xorg-server	https://www.x.org/wiki	80de99c9b7c0245f0e7ce1d222245175add0bb42
+xorg-server-common	21.1.23-r0	MIT	xorg-server	https://www.x.org/wiki	80de99c9b7c0245f0e7ce1d222245175add0bb42
+xprop	1.2.8-r0	MIT	xprop	https://cgit.freedesktop.org/xorg/app/xprop	6867e384dbfbd0b8efadbca989e9778190e89496
+xrandr	1.5.3-r0	MIT	xrandr	https://www.x.org/wiki/	4c327c1f4af3b19d2b65168c241e271881746d73
+xrdb	1.2.2-r0	MIT	xrdb	https://xorg.freedesktop.org/	6867e384dbfbd0b8efadbca989e9778190e89496
+xset	1.2.5-r1	MIT	xset	https://xorg.freedesktop.org/	e1b77cbba8275696e70cc7c1c4c8d25961f84393
+xsetroot	1.1.3-r1	MIT	xsetroot	https://xorg.freedesktop.org/	e1b77cbba8275696e70cc7c1c4c8d25961f84393
+xterm	403-r0	MIT	xterm	https://invisible-island.net/xterm	3a6c3ed539c6fa9d97e3f01d363b41d95b8399fa
+xwininfo	1.1.6-r0	MIT	xwininfo	https://cgit.freedesktop.org/xorg/app/xwininfo	55a9d95d44c8c4830342df61685d7f3f97a5b4e6
+xz-libs	5.8.5-r0	GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later	xz	https://tukaani.org/xz/	1137b8a4ee2b8779a338cffc8c2ce69460a1d547
+zlib	1.4-r0	Zlib	zlib	https://zlib.net/	0436c6d655a04cbfd7987202a970f5aa7870a901
+zsh	5.9-r6	MIT-Modern-Variant AND GPL-2.0-only	zsh	https://www.zsh.org/	5af77998a3338f7f33bf6ffd9a5ae1b144a024c7
+zsh-syntax-highlighting	0.8.0-r1	BSD-3-Clause	zsh-syntax-highlighting	https://github.com/zsh-users/zsh-syntax-highlighting	0fdf60558b6281a98d0bba2959236023901c7ab5
+zstd-libs	1.6.0-r1	BSD-3-Clause OR GPL-2.0-or-later	zstd	https://facebook.github.io/zstd/	7977bff716a0f7cf852fc81277b36d6e6e8d47b3
+linux-lts	6.18.68-r0	GPL-2.0-only	linux-lts	https://www.kernel.org	3b3df12c3f396e00f30721c6a414a255af39b322

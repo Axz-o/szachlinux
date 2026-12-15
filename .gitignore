@@ -1,0 +1,5 @@
+.cache/
+dist/candidate-*.iso
+tests/*.ppm
+__pycache__/
+dist/*.iso

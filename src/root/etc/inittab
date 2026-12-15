@@ -1,0 +1,4 @@
+::sysinit:/usr/local/bin/live-start
+tty1::respawn:/usr/local/bin/live-x
+tty2::respawn:/bin/su - player
+::ctrlaltdel:/sbin/reboot

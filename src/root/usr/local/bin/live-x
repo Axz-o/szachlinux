@@ -1,0 +1,7 @@
+#!/bin/sh
+export LANG=C.UTF-8
+if ! grep -qw textonly /proc/cmdline; then
+  xinit /usr/local/bin/live-client -- /usr/libexec/Xorg :0 vt1 -nolisten tcp -noreset -extension GLX -dpi 96 -logfile /var/log/Xorg.0.log >>/var/log/session 2>&1
+fi
+echo 'SzachLinux console    /    type exit to retry the desktop'
+exec su - player

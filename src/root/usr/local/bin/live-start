@@ -1,0 +1,19 @@
+#!/bin/sh
+chown -R player:player /home/player /run/player
+chmod 700 /run/player
+mkfifo /run/session-action
+chown player /run/session-action
+chmod 600 /run/session-action
+(while true; do
+    read -r action </run/session-action
+    case "$action" in
+      off) poweroff ;;
+      restart) reboot ;;
+    esac
+done) &
+ip link set lo up
+udevd --daemon
+modprobe evdev
+udevadm trigger --type=subsystems --action=add
+udevadm trigger --type=devices --action=add
+udevadm settle --timeout=12
