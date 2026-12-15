@@ -1,4 +1,8 @@
-<img src="szach-mat-logo.png">
+
+<p align="center">
+  <img src="./szach-mat-logo.png" width="180" alt="Szach Linux Logo">
+</p>
+
 <h1 align="center">SZACH LINUX</h1>
 
 <p align="center">
@@ -46,5 +50,5 @@ Features and system appearance are subject to change.
 <p align="center">
   <strong>© 2026 Szach Linux</strong>
   <br>
-  Created by Axz-o.
+  Created by <a href="https://github.com/Axz-o">Axz-o</a>.
 </p>
