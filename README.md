@@ -1,4 +1,4 @@
-
+<img src="szach-mat-logo.png">
 <h1 align="center">SZACH LINUX</h1>
 
 <p align="center">
