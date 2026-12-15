@@ -4,6 +4,8 @@ U=${H:-/usr}
 mkdir -p iso/{isolinux,EFI/BOOT,boot/grub}
 cp "$U/lib/ISOLINUX/isolinux.bin" "$U/lib/syslinux/modules/bios/ldlinux.c32" "$SRC/src/isolinux.cfg" iso/isolinux
 cp "$SRC/src/grub.cfg" iso/boot/grub
+# Preserve the original hybrid ISO Rock Ridge permissions on native Linux.
+chmod 755 iso/boot/grub/grub.cfg iso/isolinux/isolinux.cfg
 cp kernel/boot/vmlinuz-lts iso/boot/gambit
 grub-mkimage -O x86_64-efi -d "$U/lib/grub/x86_64-efi" -p /boot/grub -o iso/EFI/BOOT/BOOTX64.EFI -c "$SRC/src/early.cfg" part_gpt part_msdos fat iso9660 normal linux search search_fs_file configfile all_video echo test reboot halt
 truncate -s 4M iso/boot/efi.img
